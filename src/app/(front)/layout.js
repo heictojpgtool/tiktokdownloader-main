@@ -4,8 +4,9 @@ import Footer from "@/components/footer";
 import { languages, translations } from "@/i18n/translations";
 
 export const metadata = {
-  title: "TikTok Video Download – Watermark Free | TikTok Downloader Pakistan",
-  description: "Download TikTok videos without watermark in HD. Free TikTok to MP4 & MP3. No app, no account needed.",
+  title: "SSSTikTok – TikTok Video Downloader Without Watermark",
+  description:
+    "Download TikTok videos without watermark in HD quality. Free SSSTikTok downloader for MP4 & MP3 videos online.",
   icons: { icon: "/tiktok-favicon.webp" },
   robots: { index: true, follow: true },
 };
